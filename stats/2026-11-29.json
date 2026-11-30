@@ -1,0 +1,14 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Tasa de Desempleo del trimestre móvil agosto-octubre 2026",
+    "description": "Promedio trimestral (trimestre móvil agosto-octubre) de la tasa de desempleo según la Encuesta Continua de Hogares del INE. Baja respecto al trimestre previo (julio-setiembre, 7,1%) y también frente al mismo período de 2025, donde fue dos décimas mayor.",
+    "indicator": "unemployment",
+    "value": 6.9,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://ladiaria.com.uy/trabajo/articulo/2026/11/el-desempleo-cayo-seis-decimas-y-se-ubico-en-65-en-noviembre-segun-el-ine/"
+  }
+]

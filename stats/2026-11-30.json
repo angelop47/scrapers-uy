@@ -1,0 +1,38 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-19",
+    "title": "Aprobación Presidencial de Yamandú Orsi (Opción - 4º Trimestre 2026)",
+    "description": "Porcentaje de uruguayos que aprueba el desempeño del presidente según el informe de opinión pública de Opción del cuarto trimestre de 2026. Bajó desde 22% en el trimestre anterior. El 49% lo desaprueba y el 31% es neutral. El saldo de aprobación queda en -29 puntos.",
+    "indicator": "approval_rating",
+    "value": 20,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": false,
+    "source": "https://www.montevideo.com.uy/Noticias/Ultima-encuesta-de-Opcion-la-aprobacion-de-Orsi-es-de-20-y-la-desaprobacion-de-49--uc982109"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-09-30",
+    "title": "Salario Real Interanual de Setiembre 2026",
+    "description": "Variación interanual del salario real medio según el Índice Medio de Salarios del INE, con datos de setiembre de 2026. Los salarios privados subieron 1,56% real interanual y los públicos 0,69%. Sin embargo, en setiembre el salario real cayó mensualmente tanto en el sector privado (-0,41%) como en el público (-0,50%) por el efecto de la inflación.",
+    "indicator": "real_wages",
+    "value": 1.25,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": false,
+    "source": "https://www.newsdigitales.com/nota/348893/uruguay-los-salarios-subieron-5-98-pero-perdieron-poder-de-compra-en-septiembre/"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-09-30",
+    "title": "Déficit Fiscal del Sector Público Global (12 meses a Setiembre 2026)",
+    "description": "Resultado fiscal del Sector Público Global en los doce meses cerrados a setiembre de 2026, excluyendo los ingresos extraordinarios del Fideicomiso II de la Seguridad Social, según el MEF. Se mantiene en el mismo nivel que en agosto. Incluyendo esos ingresos, el déficit baja a 4,3% del PBI.",
+    "indicator": "fiscal_deficit",
+    "value": 4.7,
+    "unit": "% del PIB",
+    "trend": "stable",
+    "trend_is_good": false,
+    "source": "https://www.eltelegrafo.com/2026/10/la-caida-de-los-ingresos-y-la-estabilidad-del-gasto-mantuvieron-el-deficit-fiscal-en-47-del-pbi/"
+  }
+]

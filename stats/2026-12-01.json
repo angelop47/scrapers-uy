@@ -1,0 +1,38 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-19",
+    "title": "Aprobación de la gestión del gobierno (Opción - 4º Trimestre 2026)",
+    "description": "Porcentaje de uruguayos que califica positivamente la gestión del gobierno nacional, según Opción Consultores (trabajo de campo oct-nov 2026, 803 entrevistas, margen de error ±3,5%). Se mantiene sin cambios respecto al trimestre anterior y sigue siendo baja; la opinión neutra subió de 24% a 28%.",
+    "indicator": "government_approval_rating",
+    "value": 19,
+    "unit": "%",
+    "trend": "stable",
+    "trend_is_good": false,
+    "source": "https://ladiaria.com.uy/politica/articulo/2026/11/19-de-la-poblacion-aprueba-la-gestion-del-gobierno-y-52-la-desaprueba-segun-opcion/"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-19",
+    "title": "Desaprobación de la gestión del gobierno (Opción - 4º Trimestre 2026)",
+    "description": "Porcentaje de uruguayos que evalúa negativamente la gestión del gobierno nacional, según Opción Consultores. Es la primera baja de la desaprobación desde el inicio del período, aunque sigue siendo mayoritaria; el saldo neto de evaluación quedó en -33 puntos.",
+    "indicator": "government_disapproval_rating",
+    "value": 52,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://www.elobservador.com.uy/nacional/nueva-encuesta-opcion-desaprobacion-del-gobierno-yamandu-orsi-baja-cinco-puntos-pero-sigue-52-n6063736"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-06-30",
+    "title": "Pobreza por ingresos (primer semestre 2026)",
+    "description": "Porcentaje de personas bajo la línea de pobreza por ingresos en el primer semestre de 2026, según el INE (publicado en octubre de 2026). Bajó desde 17,7% en el mismo período de 2025, y la indigencia también se redujo a 1,2%. La metodología cambió respecto a la anterior, por lo que la comparación debe tomarse con cautela.",
+    "indicator": "poverty_rate",
+    "value": 14.8,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://www.elobservador.com.uy/economia-y-empresas/pobreza-uruguay-y-fue-148-el-primer-semestre-2026-n6059738"
+  }
+]

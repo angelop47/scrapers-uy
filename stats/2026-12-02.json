@@ -1,0 +1,26 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Inflación de Octubre 2026 (IPC interanual)",
+    "description": "La inflación interanual medida por el IPC subió a 4,87% en octubre de 2026, frente a 4,68% en setiembre. La variación mensual fue de 0,59% y la acumulada en el año de 4,82%. Sigue por encima del objetivo puntual de 4,5% del BCU.",
+    "indicator": "inflation",
+    "value": 4.87,
+    "unit": "% interanual",
+    "trend": "up",
+    "trend_is_good": false,
+    "source": "https://www.gub.uy/instituto-nacional-estadistica/tematica/ipc-indice-precios-del-consumo (INE)"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-09-30",
+    "title": "Actividad Económica (IMAE) de Setiembre 2026",
+    "description": "El Indicador Mensual de Actividad Económica (IMAE) del BCU, indicador adelantado del PIB, creció 1,2% interanual en setiembre de 2026. En términos desestacionalizados aumentó 1,7% respecto a agosto, lo que sugiere una recuperación de la actividad tras el tramo previo. Los datos de PIB del tercer trimestre se publicarán a mediados de diciembre.",
+    "indicator": "economic_activity",
+    "value": 1.2,
+    "unit": "% interanual",
+    "trend": "up",
+    "trend_is_good": true,
+    "source": "https://www.elobservador.com.uy/economia-y-empresas/la-actividad-economica-crecio-17-setiembre-frente-agosto-n6065664 (BCU - IMAE)"
+  }
+]

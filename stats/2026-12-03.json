@@ -1,0 +1,50 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Tasa de Desempleo de Octubre 2026 (mensual)",
+    "description": "Tasa de desempleo mensual del INE (ECH) para octubre de 2026, con 0,6 puntos menos que en setiembre (7,1%). Es el nivel más bajo desde diciembre de 2014. El trimestre móvil agosto-octubre se ubicó en 6,9%. El dato mensual no debe confundirse con el trimestral ya guardado.",
+    "indicator": "unemployment",
+    "value": 6.5,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://www.gub.uy/instituto-nacional-estadistica/tematica/actividad-empleo-desempleo (INE - Encuesta Continua de Hogares, informe mensual Octubre 2026)"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Informalidad laboral de Octubre 2026 (no registro a la seguridad social)",
+    "description": "Proporción de ocupados sin registro en la seguridad social según el INE, medida mensual de octubre de 2026. Bajó 0,4 puntos respecto a setiembre y 0,9 puntos frente a octubre de 2025. Persisten diferencias marcadas entre Montevideo (14,7%) e interior (24,6%).",
+    "indicator": "informality",
+    "value": 20.6,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://www.gub.uy/instituto-nacional-estadistica/tematica/actividad-empleo-desempleo (INE - Encuesta Continua de Hogares, informe mensual Octubre 2026)"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Aprobación de la gestión de Orsi (Equipos - Octubre 2026)",
+    "description": "Porcentaje que aprueba la gestión del presidente Orsi según la consultora Equipos, con trabajo de campo en octubre de 2026 y difusión el 5 de noviembre. Es 4 puntos menos que la medición anterior (28%) y el saldo negativo es de 28 puntos, el más alto de la serie de la consultora.",
+    "indicator": "approval_rating",
+    "value": 24,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": false,
+    "source": "https://ladiaria.com.uy/politica/articulo/2026/11/encuesta-de-equipos-52-desaprueba-la-gestion-de-orsi-y-24-la-aprueba/ (Equipos Consultores)"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Desaprobación de la gestión de Orsi (Equipos - Octubre 2026)",
+    "description": "Porcentaje que desaprueba la gestión del presidente Orsi según la consultora Equipos, con trabajo de campo en octubre de 2026 y difusión el 5 de noviembre. Subió un punto respecto a la medición anterior (51%) y se ubica en su nivel más alto de la serie de la consultora.",
+    "indicator": "disapproval_rating",
+    "value": 52,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": false,
+    "source": "https://ladiaria.com.uy/politica/articulo/2026/11/encuesta-de-equipos-52-desaprueba-la-gestion-de-orsi-y-24-la-aprueba/ (Equipos Consultores)"
+  }
+]

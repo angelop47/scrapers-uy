@@ -1,0 +1,26 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-30",
+    "title": "Inflación de Noviembre 2026 (IPC interanual)",
+    "description": "El IPC de noviembre de 2026 registró una variación mensual de 0,30% y acumuló 5,14% en el año. La variación de los últimos 12 meses fue de 5,04%, por encima del 4,87% de octubre de 2026, lo que indica una aceleración interanual de la inflación.",
+    "indicator": "inflation",
+    "value": 5.04,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": false,
+    "source": "https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/HTML/IPC/2026/IPC%20Noviembre%202026.html"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Salario Real Mensual de Octubre 2026 (IMS Real)",
+    "description": "El Índice Medio de Salarios Real presentó una variación mensual de -0,48% en octubre de 2026, producto de caídas en el sector privado (-0,51%) y en el sector público (-0,43%). Los salarios reales ganaron 1,02% en los últimos 12 meses.",
+    "indicator": "real_wages",
+    "value": -0.48,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": false,
+    "source": "https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/HTML/IMS/2026/IMS%20Octubre%202026.html"
+  }
+]

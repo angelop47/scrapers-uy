@@ -1,0 +1,38 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-15",
+    "title": "Aprobación de la gestión de Orsi (Cifra - Octubre 2026)",
+    "description": "Cifra midió 24% de aprobación de la gestión presidencial de Orsi, 57% de desaprobación, 13% neutral y 6% sin opinión. El trabajo de campo fue del 30 de setiembre al 12 de octubre de 2026 (800 entrevistas). Cae 2 puntos respecto a agosto (26%), aunque la variación está dentro del margen de error.",
+    "indicator": "approval_rating",
+    "value": 24,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": false,
+    "source": "https://www.montevideo.com.uy/Noticias/Encuesta-Cifra-aprobacion-de-Orsi-es-de-24-y-desaprobacion-de-57--uc978759"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-28",
+    "title": "Aprobación de la gestión de Orsi (Factum - 4º Bimestre 2026)",
+    "description": "Factum registró 26% de aprobación de Orsi y 52% de desaprobación en el cuarto bimestre (setiembre-octubre), con 22% neutral. La aprobación se mantiene sin cambios respecto a la medición anterior, mientras la desaprobación baja 3 puntos. La consultora indica que aún no puede hablarse de reversión de la tendencia. Trabajo de campo: 1 al 17 de octubre, 900 entrevistas telefónicas.",
+    "indicator": "approval_rating",
+    "value": 26,
+    "unit": "%",
+    "trend": "stable",
+    "trend_is_good": false,
+    "source": "https://www.montevideo.com.uy/Noticias/Encuesta-Factum-aprobacion-de-Orsi-es-de-26-y-desaprobacion-de-52--uc980247"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-30",
+    "title": "Exportaciones de mercaderías de Noviembre 2026",
+    "description": "Las solicitudes de exportación de mercaderías en noviembre sumaron unos US$ 1.000 millones, con un aumento de 3% frente a noviembre de 2025. Crecieron la carne bovina (4%) y los concentrados de bebidas (25%), mientras cayeron la celulosa (-8%) y los lácteos (-1%). Dato reportado por el semanario Búsqueda; no se verificó la publicación original del organismo oficial.",
+    "indicator": "exports",
+    "value": 1000,
+    "unit": "millones USD",
+    "trend": "up",
+    "trend_is_good": true,
+    "source": "https://www.busqueda.com.uy/economia/exportaciones-deficit-fiscal-recaudacion-salario-costo-la-construccion-y-tipo-cambio-real-uruguay-numeros-n5419923"
+  }
+]

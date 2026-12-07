@@ -1,0 +1,38 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-30",
+    "title": "Inflación subyacente de Noviembre 2026 (IPC con exclusiones, 12 meses)",
+    "description": "Variación interanual del IPC sin verduras, frutas, combustibles, tarifados y administrados. Sube respecto a la subyacente de 4,6% reportada por el BCU para octubre, lo que indica presión de precios que se extiende algo más allá de alimentos y tarifas. Se publica en el informe de Noviembre 2026 del INE.",
+    "indicator": "core_inflation",
+    "value": 4.79,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": false,
+    "source": "https://www5.ine.gub.uy/documents/Estad%C3%ADsticasecon%C3%B3micas/HTML/IPC/2026/IPC%20Noviembre%202026.html"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-16",
+    "title": "Tasa de Política Monetaria (TPM) decidida por el BCU en Noviembre 2026",
+    "description": "El Directorio del BCU mantuvo la TPM sin cambios, por unanimidad, tras haberla subido de 5,75% a 6% en octubre. La decisión busca que la inflación converja a la meta de 4,5%, con el rango de tolerancia entre 3% y 6%.",
+    "indicator": "monetary_policy_rate",
+    "value": 6,
+    "unit": "%",
+    "trend": "stable",
+    "trend_is_good": true,
+    "source": "https://www.bcu.gub.uy/Comunicaciones/Paginas/Detalle-Noticia.aspx?noticia=569&title=El-BCU-mantiene-la-Tasa-de-Pol%C3%ADtica-Monetaria-en-6%25"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-13",
+    "title": "Expectativa de inflación de analistas para cierre de 2026 (relevamiento BCU)",
+    "description": "El relevamiento mensual de analistas del BCU elevó en dos décimas la proyección de inflación para el cierre de 2026, hasta 5,1%. Para 2027 y 2028 las expectativas se mantienen cerca de 4,6%. Es un deterioro leve de las expectativas.",
+    "indicator": "inflation_expectations",
+    "value": 5.1,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": false,
+    "source": "https://ladiaria.com.uy/economia/articulo/2026/11/un-panorama-mas-complejo-para-la-politica-monetaria/"
+  }
+]

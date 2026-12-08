@@ -1,0 +1,50 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-12-02",
+    "title": "Proyección de crecimiento del PIB 2026 (MEF, punto medio del rango 1,3%-1,4%)",
+    "description": "El MEF, a través de su ministro Gabriel Oddone, recortó la proyección de crecimiento para 2026 desde 1,6% a un rango de 1,3%-1,4%, principalmente por el efecto de la sequía sobre el agro. El valor es una proyección oficial, no un dato observado; se consigna el punto medio del rango.",
+    "indicator": "gdp_growth_projection",
+    "value": 1.35,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": false,
+    "source": "https://www.infobae.com/america/america-latina/2026/12/02/el-gobierno-de-uruguay-reconocio-que-el-pais-crecera-menos-de-lo-previsto-en-2026/"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-30",
+    "title": "Salario Real Interanual de Octubre 2026",
+    "description": "Variación interanual del poder adquisitivo del salario medio en octubre de 2026, tras descontar la inflación de doce meses. Se desaceleró frente al 1,2% registrado en setiembre, aunque sigue en terreno positivo.",
+    "indicator": "real_wage_yoy",
+    "value": 1.02,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": false,
+    "source": "https://www.busqueda.com.uy/economia/exportaciones-deficit-fiscal-recaudacion-salario-costo-la-construccion-y-tipo-cambio-real-uruguay-numeros-n5419923"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Déficit Fiscal del Sector Público Global (12 meses a Octubre 2026)",
+    "description": "Resultado fiscal anual del sector público global a octubre, equivalente a 4,7% del PIB sin considerar el efecto del FSS II. Coincide con el valor de los 12 meses a setiembre; el perímetro Gobierno Central-BPS, que abarca la regla fiscal, también se mantuvo en 4,1% del PIB.",
+    "indicator": "fiscal_deficit",
+    "value": 4.7,
+    "unit": "% del PIB",
+    "trend": "stable",
+    "trend_is_good": false,
+    "source": "https://www.busqueda.com.uy/economia/exportaciones-deficit-fiscal-recaudacion-salario-costo-la-construccion-y-tipo-cambio-real-uruguay-numeros-n5419923"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Subempleo de Octubre 2026",
+    "description": "Porcentaje de personas ocupadas que trabajan menos horas de las que desean y están disponibles para trabajar más. Se mantuvo similar al de setiembre y quedó 0,6 puntos por debajo de octubre de 2025.",
+    "indicator": "underemployment",
+    "value": 8.9,
+    "unit": "%",
+    "trend": "stable",
+    "trend_is_good": true,
+    "source": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2026/Mercado_laboral_IN_SOC_MEL_2026_M_10_v1_0.html"
+  }
+]

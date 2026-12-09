@@ -1,0 +1,50 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-19",
+    "title": "Aprobación presidencial de Orsi (Opción - 4º Trimestre 2026)",
+    "description": "Porcentaje de uruguayos que aprueba el desempeño personal del presidente Yamandú Orsi en la encuesta de Opción (trabajo de campo entre octubre y noviembre de 2026). Baja dos puntos frente al trimestre anterior (22%). Saldo presidencial de -29 puntos.",
+    "indicator": "approval_rating",
+    "value": 20,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": false,
+    "source": "https://www.montevideo.com.uy/Noticias/Ultima-encuesta-de-Opcion-la-aprobacion-de-Orsi-es-de-20-y-la-desaprobacion-de-49--uc982109"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-19",
+    "title": "Desaprobación presidencial de Orsi (Opción - 4º Trimestre 2026)",
+    "description": "Porcentaje de uruguayos que desaprueba el desempeño personal del presidente Yamandú Orsi según Opción. Retrocede desde el 50% del trimestre anterior, con el 31% en posición neutra.",
+    "indicator": "disapproval_rating",
+    "value": 49,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://www.montevideo.com.uy/Noticias/Ultima-encuesta-de-Opcion-la-aprobacion-de-Orsi-es-de-20-y-la-desaprobacion-de-49--uc982109"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-15",
+    "title": "Desaprobación de la gestión de Orsi (Cifra - Octubre 2026)",
+    "description": "Porcentaje de uruguayos que desaprueba la gestión del presidente según Cifra, con trabajo de campo entre el 30 de setiembre y el 12 de octubre de 2026 (800 casos). Se mantiene estable respecto a la medición de agosto, en un nivel muy alto.",
+    "indicator": "disapproval_rating",
+    "value": 57,
+    "unit": "%",
+    "trend": "stable",
+    "trend_is_good": false,
+    "source": "https://www.portada.com.uy/encuesta-de-cifra-orsi-tiene-24-de-aprobacion-y-57-desaprueba-su-gestion-100787"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-28",
+    "title": "Desaprobación de la gestión de Orsi (Factum - 4º Bimestre 2026)",
+    "description": "Porcentaje que desaprueba la gestión presidencial en la encuesta de Factum (1 al 17 de octubre de 2026, 900 entrevistas telefónicas). Baja tres puntos respecto a la medición previa (55%), mientras la aprobación se mantuvo estancada en 26%.",
+    "indicator": "disapproval_rating",
+    "value": 52,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://www.montevideo.com.uy/Noticias/Encuesta-Factum-aprobacion-de-Orsi-es-de-26-y-desaprobacion-de-52--uc980247"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-19",
+    "title": "Desaprobación de la gestión del gobierno de Orsi (Opción - 4º Trimestre 2026)",
+    "description": "Según Opción Consultores, el 52% de los uruguayos desaprueba la gestión del gobierno, cinco puntos menos que en el trimestre anterior (57%), lo que interrumpe seis trimestres de deterioro continuo. Es la primera baja de la desaprobación desde el inicio del mandato, aunque la evaluación sigue siendo mayoritariamente negativa. Relevamiento realizado entre octubre y noviembre de 2026.",
+    "indicator": "government_disapproval_rating",
+    "value": 52,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://ladiaria.com.uy/politica/articulo/2026/11/19-de-la-poblacion-aprueba-la-gestion-del-gobierno-y-52-la-desaprueba-segun-opcion/"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-19",
+    "title": "Aprobación de la gestión del gobierno de Orsi (Opción - 4º Trimestre 2026)",
+    "description": "Según Opción Consultores, la aprobación de la gestión del gobierno se mantuvo en 19% en el cuarto trimestre de 2026, sin cambios respecto a la medición anterior. La caída de la desaprobación no se tradujo en más apoyo, sino en un aumento de las opiniones neutras (de 24% a 28%). La consultora considera que la estructura de aprobación sigue siendo claramente deficitaria.",
+    "indicator": "government_approval_rating",
+    "value": 19,
+    "unit": "%",
+    "trend": "stable",
+    "trend_is_good": false,
+    "source": "https://ladiaria.com.uy/politica/articulo/2026/11/19-de-la-poblacion-aprueba-la-gestion-del-gobierno-y-52-la-desaprueba-segun-opcion/"
+  }
+]

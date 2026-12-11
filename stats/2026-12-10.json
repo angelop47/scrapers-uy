@@ -1,0 +1,26 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-09-30",
+    "title": "Actividad económica (IMAE) de Setiembre 2026",
+    "description": "Indicador Mensual de Actividad Económica del BCU, que anticipa la trayectoria del PIB. Creció 1,2% interanual y 1,7% mensual desestacionalizado respecto a agosto. Según estimaciones de analistas, el dato anticipa una mejora del PIB del tercer trimestre, cuyo dato oficial se publicará en diciembre.",
+    "indicator": "economic_activity",
+    "value": 1.2,
+    "unit": "% interanual",
+    "trend": "up",
+    "trend_is_good": true,
+    "source": "https://www.bcu.gub.uy (IMAE setiembre 2026); cobertura en https://www.elobservador.com.uy/economia-y-empresas/la-actividad-economica-crecio-17-setiembre-frente-agosto-n6065664"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Desempleo del trimestre móvil agosto-octubre 2026",
+    "description": "Tasa de desempleo medida como trimestre móvil de la Encuesta Continua de Hogares, menos volátil que el dato mensual. Se ubicó en 6,9%, frente a 7,1% en el mismo trimestre de 2025, con tasa de actividad de 64,1% y tasa de empleo de 59,6%. La tendencia se compara con el año anterior, no con el trimestre previo.",
+    "indicator": "unemployment",
+    "value": 6.9,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2026/Mercado_laboral_IN_SOC_MEL_2026_M_10_v1_0.html"
+  }
+]

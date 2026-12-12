@@ -1,0 +1,62 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Tasa de desempleo de Octubre 2026 (mensual)",
+    "description": "Tasa de desempleo mensual medida por la ECH del INE para octubre de 2026, con tasa de actividad de 64,0% y tasa de empleo de 59,8%. Es distinta del dato de trimestre móvil agosto-octubre ya guardado. Bajó 0,6 puntos respecto al mes anterior.",
+    "indicator": "unemployment",
+    "value": 6.5,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://www.gub.uy/instituto-nacional-estadistica/comunicacion/publicaciones"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-30",
+    "title": "Inflación mensual de Noviembre 2026 (IPC)",
+    "description": "Variación mensual del IPC del INE en noviembre de 2026. Es un indicador distinto de la inflación interanual ya guardada. La variación acumulada en el año fue de 5,14% y la de los últimos 12 meses de 5,04%.",
+    "indicator": "inflation",
+    "value": 0.3,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://www.gub.uy/instituto-nacional-estadistica/tematica/ipc-indice-precios-del-consumo"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Índice Medio de Salarios nominal interanual de Octubre 2026",
+    "description": "Variación interanual del Índice Medio de Salarios nominal (IMS) de octubre de 2026, publicada por el INE. Es un dato nominal, no real. Frente al 6,16% de setiembre, la tasa se redujo, lo que indica un menor crecimiento de los salarios nominales.",
+    "indicator": "nominal_wages",
+    "value": 5.94,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": false,
+    "source": "https://www.gub.uy/instituto-nacional-estadistica/comunicacion/publicaciones"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Aprobación de la gestión de Orsi (Equipos - Octubre 2026)",
+    "description": "Porcentaje de encuestados que aprueba la gestión del gobierno de Orsi según Equipos, con mediciones de octubre de 2026. Bajó cuatro puntos respecto a la medición anterior y el saldo negativo de 28 puntos es el más alto de la serie de la consultora.",
+    "indicator": "approval_rating",
+    "value": 24,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": false,
+    "source": "https://ladiaria.com.uy/politica/articulo/2026/11/encuesta-de-equipos-52-desaprueba-la-gestion-de-orsi-y-24-la-aprueba/"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Desaprobación de la gestión de Orsi (Equipos - Octubre 2026)",
+    "description": "Porcentaje de encuestados que desaprueba la gestión del gobierno de Orsi según Equipos, con mediciones de octubre de 2026. Subió un punto respecto a la medición anterior y se ubica en el nivel más alto de la serie de la consultora.",
+    "indicator": "disapproval_rating",
+    "value": 52,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": false,
+    "source": "https://ladiaria.com.uy/politica/articulo/2026/11/encuesta-de-equipos-52-desaprueba-la-gestion-de-orsi-y-24-la-aprueba/"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Variación mensual del Costo de la Construcción de Vivienda (ICCV) de Octubre",
+    "description": "El costo de construir una vivienda subió 0,16% en octubre, frente a 0,14% en setiembre, con presión principal de materiales y gastos generales; la mano de obra se mantuvo prácticamente estable. El 12 meses del índice con participación pública llegó a 5,11%. Las cifras de octubre provienen de notas que citan el informe del INE; conviene verificarlas en el informe oficial.",
+    "indicator": "construction_cost_index",
+    "value": 0.16,
+    "unit": "% mensual",
+    "trend": "up",
+    "trend_is_good": false,
+    "source": "https://www.gub.uy/instituto-nacional-estadistica/tematica/icc-indice-costo-construccion"
+  }
+]

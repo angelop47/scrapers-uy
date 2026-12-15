@@ -1,0 +1,26 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-15",
+    "title": "Simpatía hacia Orsi (Cifra - Octubre 2026)",
+    "description": "Porcentaje de encuestados que expresa simpatía personal hacia el presidente Orsi. Bajó desde 43% en agosto y el 41% actual es el valor más bajo de la serie reciente. Imagen personal, no aprobación de gestión.",
+    "indicator": "president_sympathy",
+    "value": 41,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": false,
+    "source": "https://www.montevideo.com.uy/Noticias/Encuesta-Cifra-aprobacion-de-Orsi-es-de-24-y-desaprobacion-de-57--uc978759"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-15",
+    "title": "Antipatía hacia Orsi (Cifra - Octubre 2026)",
+    "description": "Porcentaje de encuestados que expresa antipatía personal hacia el presidente Orsi. Subió desde 32% en agosto y se ubica por debajo del pico de 52% registrado en junio. Imagen personal, no aprobación de gestión.",
+    "indicator": "president_antipathy",
+    "value": 47,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": false,
+    "source": "https://www.montevideo.com.uy/Noticias/Encuesta-Cifra-aprobacion-de-Orsi-es-de-24-y-desaprobacion-de-57--uc978759"
+  }
+]

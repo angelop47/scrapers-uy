@@ -1,0 +1,26 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-12-14",
+    "title": "Aprobación de la gestión de Orsi (Factum - 6º Bimestre 2026)",
+    "description": "Porcentaje de la población que aprueba la gestión del presidente Yamandú Orsi en la medición de noviembre-diciembre de Factum (encuesta telefónica). Se mantiene sin cambios respecto al bimestre anterior y es la tercera medición consecutiva en el mismo nivel. El 21% no aprueba ni desaprueba y el 1% no sabe o no contesta.",
+    "indicator": "approval_rating",
+    "value": 26,
+    "unit": "%",
+    "trend": "stable",
+    "trend_is_good": false,
+    "source": "https://ladiaria.com.uy/politica/articulo/2026/12/el-gobierno-alcanzo-una-fase-de-estabilizacion-y-la-desaprobacion-de-yamandu-orsi-se-mantiene-en-52-segun-factum/"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-12-14",
+    "title": "Desaprobación de la gestión de Orsi (Factum - 6º Bimestre 2026)",
+    "description": "Porcentaje de la población que desaprueba la gestión del presidente Yamandú Orsi según la encuesta de Factum del bimestre noviembre-diciembre. El nivel se mantiene igual al de la medición anterior, con la desaprobación todavía más del doble que la aprobación.",
+    "indicator": "disapproval_rating",
+    "value": 52,
+    "unit": "%",
+    "trend": "stable",
+    "trend_is_good": false,
+    "source": "https://ladiaria.com.uy/politica/articulo/2026/12/el-gobierno-alcanzo-una-fase-de-estabilizacion-y-la-desaprobacion-de-yamandu-orsi-se-mantiene-en-52-segun-factum/"
+  }
+]

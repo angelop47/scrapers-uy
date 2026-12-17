@@ -1,0 +1,74 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-09-30",
+    "title": "PIB interanual del Tercer Trimestre 2026",
+    "description": "El PIB creció 1,5% interanual en julio-setiembre de 2026 frente al mismo período de 2025, según Cuentas Nacionales del BCU. Revierte la contracción de 0,5% interanual del segundo trimestre.",
+    "indicator": "gdp_growth",
+    "value": 1.5,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": true,
+    "source": "Banco Central del Uruguay (BCU) - Informe de Cuentas Nacionales, https://www.bcu.gub.uy/Estadisticas-e-Indicadores/Paginas/Ultimo-informe-disponible.aspx"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-09-30",
+    "title": "PIB trimestral desestacionalizado del Tercer Trimestre 2026",
+    "description": "Variación del PIB desestacionalizado de julio-setiembre frente al trimestre abril-junio, según el BCU. Compensa la caída de 0,8% registrada en el segundo trimestre, aunque la industria manufacturera retrocedió 2% en el trimestre.",
+    "indicator": "gdp_growth_quarterly",
+    "value": 1.1,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": true,
+    "source": "Banco Central del Uruguay (BCU) - Informe de Cuentas Nacionales, https://www.bcu.gub.uy/Estadisticas-e-Indicadores/Paginas/Ultimo-informe-disponible.aspx"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Producción industrial (IVFIM) de Octubre 2026",
+    "description": "El volumen físico de la industria manufacturera fue 7,4% mayor que en octubre de 2025, impulsado por farmacéuticos, alimentos y refinación de petróleo, aunque el personal ocupado bajó 0,9%. Desestacionalizado, subió 3,5% frente a setiembre. El dato se publicó el 15 de diciembre de 2026.",
+    "indicator": "industrial_production",
+    "value": 7.4,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": true,
+    "source": "Instituto Nacional de Estadística (INE) - Índice de Volumen Físico de la Industria Manufacturera (IVFIM) Octubre 2026, https://www.gub.uy/instituto-nacional-estadistica/"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-30",
+    "title": "Inflación acumulada en el año a Noviembre 2026 (IPC)",
+    "description": "El IPC acumulado desde enero de 2026 alcanza 5,14%, frente a 4,82% acumulado a octubre. Es un indicador complementario a la inflación interanual, que se ubica por encima del rango meta del BCU (3%-6%).",
+    "indicator": "inflation_ytd",
+    "value": 5.14,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": false,
+    "source": "Instituto Nacional de Estadística (INE) - Índice de Precios del Consumo (IPC) Noviembre 2026, https://www.gub.uy/instituto-nacional-estadistica/tematica/ipc-indice-precios-del-consumo"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-19",
+    "title": "Aprobación del presidente Orsi (Opción - 4º Trimestre 2026)",
+    "description": "Aprobación personal del presidente Yamandú Orsi, distinta de la aprobación de la gestión del gobierno. Se ubica en 20%, frente a 22% en el trimestre anterior. La consultora indica que el cambio no es significativo.",
+    "indicator": "approval_rating",
+    "value": 20,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": false,
+    "source": "Opción (consultora) - Informe de opinión pública 4º Trimestre 2026, https://www.montevideo.com.uy/Noticias/Ultima-encuesta-de-Opcion-la-aprobacion-de-Orsi-es-de-20-y-la-desaprobacion-de-49--uc982109"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-19",
+    "title": "Desaprobación del presidente Orsi (Opción - 4º Trimestre 2026)",
+    "description": "Desaprobación personal del presidente Yamandú Orsi según Opción, que baja a 49% desde 50% en el trimestre anterior. En el electorado de la Coalición Republicana la desaprobación es de 73%.",
+    "indicator": "disapproval_rating",
+    "value": 49,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "Opción (consultora) - Informe de opinión pública 4º Trimestre 2026, https://www.montevideo.com.uy/Noticias/Ultima-encuesta-de-Opcion-la-aprobacion-de-Orsi-es-de-20-y-la-desaprobacion-de-49--uc982109"
+  }
+]

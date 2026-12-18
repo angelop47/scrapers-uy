@@ -1,0 +1,26 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-12-16",
+    "title": "Aprobación de la gestión de Orsi (Equipos - Noviembre 2026)",
+    "description": "Porcentaje de encuestados que aprueba la gestión del presidente Orsi según Equipos Consultores. El relevamiento se hizo entre el 19 de noviembre y el 6 de diciembre de 2026 y registró una mejora de cuatro puntos frente a octubre (24%), la medición menos desfavorable de la tercera etapa de evaluación iniciada en abril de 2026. La consultora advierte que la estructura general de opiniones no cambió sustancialmente.",
+    "indicator": "approval_rating",
+    "value": 28,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": true,
+    "source": "Equipos Consultores, difundido por Caras y Caretas: https://www.carasycaretas.com.uy/politica/segun-equipos-la-aprobacion-orsi-aumento-y-cayo-la-desaprobacion-n102017"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-12-16",
+    "title": "Desaprobación de la gestión de Orsi (Equipos - Noviembre 2026)",
+    "description": "Porcentaje de encuestados que desaprueba la gestión del presidente Orsi según Equipos Consultores (relevamiento del 19 de noviembre al 6 de diciembre de 2026). La desaprobación bajó seis puntos desde octubre (52%), aunque se mantiene por encima de la aprobación; el saldo neto mejoró de -28 a -18 puntos. La mejora se explica sobre todo por un desplazamiento de votantes del Frente Amplio hacia opiniones intermedias.",
+    "indicator": "disapproval_rating",
+    "value": 46,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "Equipos Consultores, difundido por Caras y Caretas: https://www.carasycaretas.com.uy/politica/segun-equipos-la-aprobacion-orsi-aumento-y-cayo-la-desaprobacion-n102017"
+  }
+]

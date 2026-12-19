@@ -1,0 +1,50 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-30",
+    "title": "Simpatía hacia Orsi (Equipos - Noviembre 2026)",
+    "description": "Porcentaje de personas con imagen positiva de Yamandú Orsi como figura política, según Equipos Consultores. Se ubica 10 puntos por encima de su aprobación como presidente (28%). La consultora indica que la simpatía personal se mantuvo estable respecto a octubre.",
+    "indicator": "sympathy_rating",
+    "value": 38,
+    "unit": "%",
+    "trend": "stable",
+    "trend_is_good": false,
+    "source": "https://ladiaria.com.uy/politica/articulo/2026/12/28-aprueba-la-gestion-de-orsi-como-presidente-de-la-republica-y-46-la-desaprueba-segun-equipos/"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-13",
+    "title": "Aprobación de la gestión del gobierno (Opción - 4º Trimestre 2026)",
+    "description": "Porcentaje de la población que califica positivamente la gestión del gobierno nacional, según Opción. El nivel se mantiene en 19% pese a la caída de la desaprobación, por el aumento de las opiniones neutras (de 24% a 28%).",
+    "indicator": "government_approval_rating",
+    "value": 19,
+    "unit": "%",
+    "trend": "stable",
+    "trend_is_good": false,
+    "source": "https://ladiaria.com.uy/politica/articulo/2026/11/19-de-la-poblacion-aprueba-la-gestion-del-gobierno-y-52-la-desaprueba-segun-opcion/"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-13",
+    "title": "Desaprobación de la gestión del gobierno (Opción - 4º Trimestre 2026)",
+    "description": "Porcentaje de la población que evalúa negativamente la gestión del gobierno nacional, según Opción. Es la primera baja de la desaprobación desde el inicio del período de gobierno, aunque sigue siendo mayoritaria.",
+    "indicator": "government_disapproval_rating",
+    "value": 52,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://www.larepublica.co/globoeconomia/la-desaprobacion-del-gobierno-de-orsi-baja-cinco-puntos-pero-sigue-en-52-4524268"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Variación mensual del Índice Medio de Salarios nominal de Octubre 2026",
+    "description": "Variación mensual del salario nominal medio según el INE. Es algo mayor que la de septiembre (0,10%) y se mantiene en un ritmo moderado.",
+    "indicator": "nominal_wage_index_monthly_change",
+    "value": 0.11,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": true,
+    "source": "https://www.gub.uy/instituto-nacional-estadistica/tematica/ims-indice-medio-salarios"
+  }
+]

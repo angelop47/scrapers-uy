@@ -1,0 +1,14 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Desempleo de Octubre 2026",
+    "description": "Tasa de desempleo mensual del total país según la Encuesta Continua de Hogares (ECH) del INE, publicada el 23 de noviembre de 2026. Bajó 0,6 puntos respecto de setiembre (7,1%) y 0,8 puntos interanual, en el nivel más bajo desde 2014. La tasa de actividad fue de 64,0% y la de empleo de 59,8%.",
+    "indicator": "unemployment",
+    "value": 6.5,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://www.gub.uy/instituto-nacional-estadistica/tematica/actividad-empleo-desempleo (INE - Encuesta Continua de Hogares)"
+  }
+]

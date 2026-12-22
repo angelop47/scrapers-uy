@@ -1,0 +1,26 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-30",
+    "title": "Inflación interanual (12 meses) de Noviembre 2026",
+    "description": "El IPC de los últimos 12 meses llegó a 5,04% en noviembre, frente a 4,87% en octubre, según el INE. La inflación sigue por encima de la meta de 4,5% del BCU y se aleja del rango de tolerancia de 3% a 6% que el banco considera aceptable.",
+    "indicator": "inflation_yoy",
+    "value": 5.04,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": false,
+    "source": "https://www.gub.uy/instituto-nacional-estadistica/tematica/ipc-indice-precios-del-consumo"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-16",
+    "title": "Tasa de Política Monetaria (TPM) del BCU – Noviembre 2026",
+    "description": "El Directorio del BCU mantuvo la Tasa de Política Monetaria en 6% por unanimidad, tras haberla subido en octubre. El banco argumentó que la decisión es consistente con llevar la inflación hacia la meta de 4,5% anual en el horizonte de política monetaria.",
+    "indicator": "monetary_policy_rate",
+    "value": 6,
+    "unit": "%",
+    "trend": "stable",
+    "trend_is_good": true,
+    "source": "https://www.bcu.gub.uy/Comunicaciones/Paginas/Detalle-Noticia.aspx?noticia=569&title=El-BCU-mantiene-la-Tasa-de-Pol%C3%ADtica-Monetaria-en-6%25"
+  }
+]

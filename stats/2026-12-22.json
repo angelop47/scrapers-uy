@@ -1,0 +1,50 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-30",
+    "title": "Desempleo de Noviembre 2026",
+    "description": "La tasa de desempleo (ECH) subió a 6,9% en noviembre, frente al 6,5% de octubre, y la tasa de empleo subió a 60,1%. Es un aumento del desempleo en el mes, aunque la comparación interanual muestra una leve baja.",
+    "indicator": "unemployment",
+    "value": 6.9,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": false,
+    "source": "https://www.gub.uy/instituto-nacional-estadistica/tematica/actividad-empleo-desempleo"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-11-30",
+    "title": "Desempleo del trimestre móvil setiembre-noviembre 2026",
+    "description": "El desempleo del trimestre móvil setiembre-noviembre se ubicó en 6,8%, frente al 7,1% del trimestre junio-agosto. Suaviza la variación mensual y muestra una reducción del desempleo en el período.",
+    "indicator": "unemployment",
+    "value": 6.8,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://ladiaria.com.uy/articulo/2026/12/el-desempleo-crecio-cuatro-decimas-y-fue-de-69-en-noviembre-de-acuerdo-con-el-ine/"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-31",
+    "title": "Variación mensual del Índice de Costo de la Construcción de Vivienda (ICCV) de Octubre 2026",
+    "description": "El costo de construir viviendas subió 0,16% en octubre. El impulso vino sobre todo de materiales y gastos generales, mientras la mano de obra prácticamente no varió. El dato es levemente mayor al de setiembre (0,14%), lo que implica una aceleración marginal de los costos de construcción.",
+    "indicator": "construction_cost_index",
+    "value": 0.16,
+    "unit": "% mensual",
+    "trend": "up",
+    "trend_is_good": false,
+    "source": "https://www.gub.uy/instituto-nacional-estadistica/comunicacion/publicaciones/indice-costo-construccion-vivienda-iccv-octubre-2026"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-10-12",
+    "title": "Aprobación de la gestión de Orsi (Cifra - Octubre 2026)",
+    "description": "Según Cifra, el 24% aprueba la gestión del presidente Orsi y el 57% la desaprueba, con datos de campo del 30 de setiembre al 12 de octubre. La aprobación bajó dos puntos respecto a agosto (26%), aunque la diferencia está dentro del margen de error.",
+    "indicator": "approval_rating",
+    "value": 24,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": false,
+    "source": "https://ladiaria.com.uy/politica/articulo/2026/10/24-aprueba-la-gestion-de-orsi-y-57-la-desaprueba-segun-cifra/"
+  }
+]

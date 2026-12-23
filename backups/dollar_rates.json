@@ -62291,5 +62291,12 @@
     "apertura": 42.3,
     "maximo": 42.6,
     "minimo": 42.3
+  },
+  {
+    "date": "2026-12-21",
+    "ultimo": 42.6,
+    "apertura": 42.7,
+    "maximo": 42.7,
+    "minimo": 42.55
   }
 ]

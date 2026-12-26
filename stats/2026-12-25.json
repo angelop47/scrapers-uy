@@ -1,0 +1,26 @@
+[
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-12-16",
+    "title": "Aprobación de la gestión de Orsi (Equipos - Noviembre 2026)",
+    "description": "Aprobación de la gestión del presidente Yamandú Orsi según Equipos Consultores, con trabajo de campo entre el 19 de noviembre y el 6 de diciembre. Sube 4 puntos respecto a octubre (24%) y alcanza su mejor registro desde agosto. El saldo neto mejora de -28 a -18 puntos, el menos negativo desde febrero de 2026.",
+    "indicator": "approval_rating",
+    "value": 28,
+    "unit": "%",
+    "trend": "up",
+    "trend_is_good": true,
+    "source": "https://www.montevideo.com.uy/Noticias/La-aprobacion-de-Orsi-subio-a-28-y-la-desaprobacion-bajo-a-46--segun-Equipos-Consultores-uc985890"
+  },
+  {
+    "mandate_id": "orsi-2025-2030",
+    "date": "2026-12-16",
+    "title": "Desaprobación de la gestión de Orsi (Equipos - Noviembre 2026)",
+    "description": "Desaprobación de la gestión del presidente Yamandú Orsi según Equipos Consultores, con trabajo de campo entre el 19 de noviembre y el 6 de diciembre. Baja 6 puntos respecto a octubre (52%), su nivel más bajo desde febrero de 2026. La caída se concentra en votantes del Frente Amplio, cuya desaprobación pasa de 29% a 20%.",
+    "indicator": "disapproval_rating",
+    "value": 46,
+    "unit": "%",
+    "trend": "down",
+    "trend_is_good": true,
+    "source": "https://www.montevideo.com.uy/Noticias/La-aprobacion-de-Orsi-subio-a-28-y-la-desaprobacion-bajo-a-46--segun-Equipos-Consultores-uc985890"
+  }
+]
